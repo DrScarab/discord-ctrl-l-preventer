@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         discord-ctrl-l-preventer
 // @namespace    https://github.com/DrScarab/discord-ctrl-l-preventer
-// @version      1.0.0
-// @description  Prevents Discord from hijacking Ctrl+L and Ctrl+D so the browser keeps its default address bar and bookmark shortcuts.
+// @version      1.0.1
+// @description  Stops Discord from hijacking Ctrl+L and Ctrl+D so the browser's address bar and bookmark shortcuts keep working.
 // @author       DrScarab
 // @license      MIT
 // @match        https://discord.com/*
 // @run-at       document-start
-// @icon         https://www.google.com/s2/favicons?sz=64&domain=discord.com
+// @icon         https://discord.com/assets/favicon.ico
 // @homepageURL  https://github.com/DrScarab/discord-ctrl-l-preventer
 // @supportURL   https://github.com/DrScarab/discord-ctrl-l-preventer/issues
 // @updateURL    https://raw.githubusercontent.com/DrScarab/discord-ctrl-l-preventer/main/discord-ctrl-l-preventer.user.js
