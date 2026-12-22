@@ -35,4 +35,4 @@ The script registers a `keydown` listener on `document` with `{ capture: true }`
 
 ## License
 
-MIT © 2026 DrScarab
+MITNC-1.0 © 2026 DrScarab — see [LICENSE](LICENSE).

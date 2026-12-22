@@ -4,7 +4,7 @@
 // @version      1.0.1
 // @description  Stops Discord from hijacking Ctrl+L and Ctrl+D so the browser's address bar and bookmark shortcuts keep working.
 // @author       DrScarab
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://discord.com/*
 // @run-at       document-start
 // @icon         https://discord.com/assets/favicon.ico
